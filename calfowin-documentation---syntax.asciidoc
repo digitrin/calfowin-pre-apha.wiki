@@ -12,8 +12,8 @@ subtraction: -
 multiplication: *
 division: /
 
-To take the power from a number you use > **, here is an example:
-> 3**5
+To take the power from a number you use **, here is an example:
+3**5
 This 3 to the 5th.
 
 To take the square root from a number you use sqrt(), here is an example:
