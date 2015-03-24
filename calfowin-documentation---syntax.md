@@ -12,7 +12,7 @@ subtraction: -
 multiplication: *
 division: /
 
-To take the power from a number you use '**', here is an example:
+To take the power from a number you use 2x *, here is an example:
 3**5
 This 3 to the 5th.
 
