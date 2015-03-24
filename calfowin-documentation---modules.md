@@ -1,7 +1,7 @@
 In CalfoWin v0_1_0_3 we have several different modules, including the basic calculating module and the currency calculator, here is a complete list of modules featured:
-CALMOD v0_1 (Calculating)
-KAPCAL v0_1 (Currency Calculator)
-UNCHE v0_1 (Unit Calculator)
+* CALMOD v0_1 (Calculating)
+* KAPCAL v0_1 (Currency Calculator)
+* UNCHE v0_1 (Unit Calculator)
 
 CALMOD v0_1:
 
