@@ -33,12 +33,12 @@ On the following page(s) we will go over every single command and all its detail
 
 CALMOD commands:
 
-equation_d
+* equation_d
 equation_d is the command to use the discriminant method to solve 2nd grade equations. Your equations should be like this: ax²+bx+c=0
 (Where a, b and c are given by you and x and x² are unknown)
 You will have to give a, b and c as input and you will get the Discriminant (D) together with x or x1 and x2. Note that currently a, b and c cannot be calculations but have to be decimal numbers.
 
-factor_d
+* factor_d
 This command lets you factorize 2nd grade equations in the form of: ax²+bx+c=0
 You have to give a, b and c and you will get; the discriminant (D), x or x1 and x2 and the factorized form of ax²+bx+c=0
 For more info see the equation_d command.
